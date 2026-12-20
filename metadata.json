@@ -1,0 +1,6 @@
+{
+  "name": "A Little Something for You",
+  "description": "Some feelings are better expressed through little surprises — an interactive romantic New Year 2027 digital gift.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
